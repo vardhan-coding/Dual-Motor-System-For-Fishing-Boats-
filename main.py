@@ -1,7 +1,7 @@
 """
 Dual Motor System for Fishing Boats
 Author: Kogila Harsha Vardhan Varma
-Hardware: Arduino + Current & Voltage Sensors, Buzzer, DC Motors
+Simulation: Pure Python-based safety monitoring system 
 """
 
 import time
